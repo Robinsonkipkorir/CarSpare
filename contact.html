@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Car & General</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* 1. Flush to top layout */
+        body { margin: 0; padding: 0; }
+        
+        /* 2. Grid Engine with Grid Areas */
+        #contact-page-wrap {
+            display: grid;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px; /* Reduced from 60px to start higher */
+            gap: 40px;
+            grid-template-areas: 
+                "header header"
+                "form details";
+            grid-template-columns: 1fr 1fr;
+            align-items: start;
+        }
+
+        /* 3. Assign grid areas */
+        .header-block { grid-area: header; margin-top: 0; }
+        .form-container { grid-area: form; }
+        .details-container { grid-area: details; }
+
+        /* 4. Reset H2 default margins to stop "pushing" */
+        .header-block h2 {
+             margin-top: 20px; 
+             /* margin-bottom: 10px; */
+            }
+
+        /* 5. Responsive Stacking */
+        @media (max-width: 900px) {
+            #contact-page-wrap {
+                grid-template-areas: "header" "form" "details";
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .reveal { opacity: 1; transition: 0.6s; }
+    </style>
+</head>
+<body>
+
+    <div id="navbar-placeholder"></div>
+
+    <main id="contact-page-wrap">
+        
+        <section class="header-block reveal">
+            <h2 class="section-title">Let’s <span>Optimize</span> Your Fleet</h2>
+            <p>Our engineering support team is ready to assist with procurement, technical specs, or maintenance inquiries.</p>
+        </section>
+
+        <section class="form-container reveal">
+            <form id="contact-form" action="#" method="POST">
+                <div class="input-row">
+                    <input type="text" placeholder="First Name" required>
+                    <input type="text" placeholder="Second Name" required>
+                </div>
+                <div class="input-row">
+                    <input type="email" placeholder="Work Email" required>
+                    <input type="password" placeholder="Password" required>
+                </div>
+                <select required>
+                    <option value="" disabled selected>Nature of Inquiry</option>
+                    <option value="parts">Part Identification (VIN/Part #)</option>
+                    <option value="logistics">Real-Time Logistics/Shipping</option>
+                    <option value="partnership">Corporate Fleet Partnership</option>
+                </select>
+                <textarea rows="5" placeholder="Please describe your machine model and technical requirements..."></textarea>
+                <button type="submit" class="cta-primary">Submit Technical Request</button>
+            </form>
+        </section>
+
+        <section class="details-container reveal">
+            <h3>Direct Assistance</h3>
+            <div class="info-list">
+                <div class="info-item"><strong>📍 HQ Address</strong><p>Car & General, Eldoret, Kenya</p></div>
+                <div class="info-item"><strong>✉️ Support Email</strong><p>info@cargeneral.com</p></div>
+                <div class="info-item"><strong>📞 Phone/GPS Support</strong><p>+254 000 000 000</p></div>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="nav-loader.js"></script>
+    <script src="footer-loader.js"></script>
+    <script src="contact.js"></script>
+</body>
+</html>

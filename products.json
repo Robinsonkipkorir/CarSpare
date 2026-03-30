@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Fuel Injector",
+    "price": "KES 12,500",
+    "img": "images/fuel-injector.jpg",
+    "desc": "Genuine high-pressure fuel injector."
+  },
+  {
+    "id": 2,
+    "name": "Air Filter",
+    "price": "KES 3,200",
+    "img": "images/air-filter.jpg",
+    "desc": "Genuine heavy-duty air filter element."
+  }
+]

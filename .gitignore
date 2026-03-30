@@ -1,0 +1,8 @@
+# Ignore personal documents
+images/*.pdf
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore Windows system files
+Thumbs.db

@@ -1,8 +1,10 @@
-# Ignore personal documents
+# Ignore personal documents (like CVs and job applications)
 images/*.pdf
+*.pdf
 
-# Ignore VS Code settings
+# Ignore VS Code local settings
 .vscode/
 
-# Ignore Windows system files
+# Ignore system files
 Thumbs.db
+.DS_Store
